@@ -6,7 +6,7 @@ Welcome to my corner of GitHub! I'm a **brand** **marketer at GitHub**, where I 
 
 I work across GitHub's marketing world — blending creativity with strategy. Day to day, you'll find me working on things like:
 
-- 🎟️ **Events** — leading developer acquisition strategy, budget, and a team across our flagship events
+- 🎟️ **Events** — leading developer acquisition strategy, budget, and a team across our flagship event, GitHub Universe
 - 📣 **Brand marketing** — keeping the GitHub voice consistent, human, and a little bit fun
 - 🌟 **Influencers & creators** — building programs and partnerships that span our brand campaigns
 - 🎬 **Content & storytelling** — podcasts, video, and series that bring developer stories to life
