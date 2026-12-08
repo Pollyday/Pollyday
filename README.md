@@ -8,8 +8,8 @@ I work across GitHub's marketing world — blending creativity with strategy. Da
 
 - 🎟️ **Events** — leading developer acquisition strategy, budget, and a team across our flagship event, GitHub Universe
 - 📣 **Brand marketing** — keeping the GitHub voice consistent, human, and a little bit fun
-- 🌟 **Influencers & creators** — building programs and partnerships that span our brand campaigns
-- 🎬 **Content & storytelling** — podcasts, video, and series that bring developer stories to life
+- 🌟 **Influencers & creators** — building programs and partnerships that span our brand campaigns on social media
+- 🎬 **Content & storytelling** — social media, podcasts, video, and series that bring developer stories to life
 - 📈 **Data-driven strategy** — optimising performance with analytics, ROI, and brand health insights
 
 ## 🔗 A few things I've worked on
